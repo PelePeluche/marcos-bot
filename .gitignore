@@ -1,0 +1,44 @@
+# Environment variables
+.env
+*.env
+
+# Virtual environments
+env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+logs/
+
+# Archives
+*.zip
+*.rar
+
+# Data files - títulos y archivos sensibles
+titles/
+titles archived/
+entregados/
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.doc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporal files
+*.tmp
+*.bak
